@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suchira Hathurusinghe | Energy storage researcher</title>
+<meta name="description" content="Research portfolio of Suchira Hathurusinghe: battery life extension, flywheel storage, biomass energy and embedded systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f1;--ink:#12232b;--mute:#4d6068;--line:#c9d4d3;--card:#fff;--amber:#c77d00;--teal:#0d5c63}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a1f;--ink:#e6eeee;--mute:#9db0b3;--line:#27393f;--card:#15262c;--amber:#f0b429;--teal:#6cc3c9}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15;margin:0}
+a{color:var(--teal)}a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 24px;white-space:nowrap}
+nav b{font-family:"Bricolage Grotesque";margin-right:auto}nav a{color:var(--mute);text-decoration:none;font-size:15px}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding:72px 0 56px}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.9rem);font-weight:700;letter-spacing:-.02em}
+.hero p{max-width:62ch;color:var(--mute)}.role{color:var(--teal);font-weight:500;margin:0 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{padding:11px 20px;border-radius:6px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500}
+.btn.main{background:var(--ink);color:var(--bg)}
+.fly{width:100%;max-width:340px;justify-self:center}
+.fly .spin{transform-origin:150px 150px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fly .spin{animation:none}html{scroll-behavior:auto}}
+.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:16px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:1.9rem;margin-bottom:24px}
+.seek{background:var(--card);border-left:5px solid var(--amber);padding:18px 22px;max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:20px 0 0}
+.chips li,.tag{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:14px;background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory}
+.shots>*{scroll-snap-align:start;width:100%;aspect-ratio:16/10;object-fit:cover}
+.ph{display:grid;place-items:center;background:repeating-linear-gradient(45deg,var(--bg),var(--bg) 10px,var(--card) 10px,var(--card) 20px);color:var(--mute);font-size:14px;text-align:center;padding:10px}
+.proj .body{padding:18px 20px 20px}.proj h3{font-size:1.2rem;margin-bottom:6px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 10px}.proj p{margin:0 0 12px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row .d{color:var(--mute);font-size:15px}.row p{margin:4px 0 0}.row strong{font-weight:500}
+.sk{display:grid;grid-template-columns:170px 1fr;gap:6px 24px}.sk dt{font-weight:500}.sk dd{margin:0;color:var(--mute)}
+footer{padding:40px 0;color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.fly{max-width:200px;justify-self:start}.row,.sk{grid-template-columns:1fr}}
+</style></head><body>
+<nav><div class="wrap"><b id="nm"></b><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
+<main>
+<header class="wrap hero"><div>
+<img id="photo" class="photo" alt="Portrait of Suchira Hathurusinghe" hidden>
+<p class="role" id="title"></p><h1 id="headline"></h1><p id="intro"></p>
+<div class="btns" id="btns"></div></div>
+<svg class="fly" viewBox="0 0 300 300" role="img" aria-label="Flywheel illustration"><g class="spin" fill="none" stroke="var(--teal)" stroke-width="3"><circle cx="150" cy="150" r="130"/><circle cx="150" cy="150" r="104" stroke="var(--amber)"/><circle cx="150" cy="150" r="22" fill="var(--amber)" stroke="none"/><path d="M150 46v82M150 172v82M46 150h82M172 150h82M77 77l58 58M165 165l58 58M223 77l-58 58M135 165l-58 58"/></g></svg></header>
+<section id="research"><div class="wrap"><h2>Research focus</h2><p class="seek" id="seek"></p><ul class="chips" id="interests"></ul></div></section>
+<section id="publications"><div class="wrap"><h2>Publications</h2><div id="pubs"></div></div></section>
+<section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid" id="projs"></div></div></section>
+<section id="background"><div class="wrap"><h2>Background</h2><div id="exp"></div><h3 style="margin:32px 0 12px">Technical skills</h3><dl class="sk" id="skills"></dl><h3 style="margin:32px 0 12px">Leadership</h3><ul id="lead"></ul></div></section>
+<section id="contact"><div class="wrap"><h2>Contact</h2><p>The best way to reach me is by email. My CV is attached below.</p><div class="btns" id="btns2"></div><h3 style="margin:32px 0 8px">Referees</h3><div id="refs"></div></div></section>
+</main>
+<footer class="wrap">© <span id="yr"></span> <span id="fn"></span>. Edit content.js to update this page.</footer>
+<script src="content.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("nm").textContent=$("fn").textContent=SITE.name;$("yr").textContent=new Date().getFullYear();
+$("title").textContent=SITE.title;$("headline").textContent=SITE.headline;$("intro").textContent=SITE.intro;$("seek").textContent=SITE.seeking;
+const p=$("photo");if(SITE.photo){p.onload=()=>p.hidden=false;p.src=SITE.photo}
+const btns=`<a class="btn main" href="mailto:${esc(SITE.email)}">Email me</a><a class="btn" href="${esc(SITE.cv)}">Download CV</a>`+SITE.links.map(l=>`<a class="btn" href="${esc(l.url)}" rel="noopener">${esc(l.label)}</a>`).join("");
+$("btns").innerHTML=$("btns2").innerHTML=btns;
+$("interests").innerHTML=SITE.interests.map(i=>`<li>${esc(i)}</li>`).join("");
+$("pubs").innerHTML=PUBLICATIONS.map(x=>`<div class="row"><div class="d">${esc(x.year)}<br>${esc(x.kind)}</div><div>${x.url?`<a href="${esc(x.url)}">${esc(x.text)}</a>`:esc(x.text)}<p class="meta">${esc(x.venue)}</p></div></div>`).join("");
+$("projs").innerHTML=PROJECTS.map(x=>`<article class="proj"><div class="shots">${(x.images||[]).map(i=>`<img src="${esc(i)}" alt="${esc(x.title)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>Photo coming: ${esc(i)}</div>'">`).join("")||'<div class="ph">Photo coming</div>'}</div><div class="body"><h3>${esc(x.title)}</h3><p class="meta">${esc(x.meta)}</p><p>${esc(x.text)}</p>${(x.tags||[]).map(t=>`<span class="tag">${esc(t)}</span> `).join("")}</div></article>`).join("");
+$("exp").innerHTML=EXPERIENCE.map(x=>`<div class="row"><div class="d">${esc(x.dates)}</div><div><strong>${esc(x.role)}</strong>, ${esc(x.org)}<p>${esc(x.text)}</p></div></div>`).join("");
+$("skills").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+$("lead").innerHTML=LEADERSHIP.map(x=>`<li>${esc(x)}</li>`).join("");
+$("refs").innerHTML=REFEREES.map(r=>`<p><strong>${esc(r.name)}</strong><br>${esc(r.role)}<br><a href="mailto:${esc(r.email)}">${esc(r.email)}</a></p>`).join("");
+</script></body></html>
