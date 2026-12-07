@@ -12,7 +12,7 @@ const SITE = {
     { label: "LinkedIn", url: "https://www.linkedin.com/in/YOUR-PROFILE" }   // <-- replace
   ],
   photo: "images/profile.jpg",   // optional portrait; leave file out to hide
-  seeking: "My latest work estimates the thermal diffusivity of coconut shell with sensor-based experiments and inverse heat conduction analysis. The data is complete and the full-length manuscript is being finalised for an indexed journal. Before this I worked on hybrid battery, capacitor and flywheel storage, battery state-of-charge estimation, biomass pyrolysis and a pedal-assist e-bike system. What connects them is building, measuring and modelling real systems.",   // <-- edit
+  seeking: "My latest work estimates the thermal diffusivity of coconut shell with sensor-based experiments and inverse heat conduction analysis. Before this I worked on hybrid battery, capacitor and flywheel storage, battery state-of-charge estimation, biomass pyrolysis and a pedal-assist e-bike system. What connects them is building, measuring and modelling real systems.",   // <-- edit
   interests: [
     "Energy systems and storage",
     "Thermal and biomass engineering",
