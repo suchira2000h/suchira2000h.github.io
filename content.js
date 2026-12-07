@@ -9,7 +9,7 @@ const SITE = {
   cv: "Suchira_Hathurusinghe_CV.pdf",
   links: [
     { label: "Google Scholar", url: "https://scholar.google.com/citations?user=etVGDnUAAAAJ&hl=en" },
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/YOUR-PROFILE" }   // <-- replace
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/suchira-hathurusinghe/" } 
   ],
   photo: "images/profile.jpg",   // optional portrait; leave file out to hide
   seeking: "My latest work estimates the thermal diffusivity of coconut shell with sensor-based experiments and inverse heat conduction analysis. Before this I worked on hybrid battery, capacitor and flywheel storage, battery state-of-charge estimation, biomass pyrolysis and a pedal-assist e-bike system. What connects them is building, measuring and modelling real systems.",   // <-- edit
