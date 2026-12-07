@@ -30,8 +30,8 @@ const PUBLICATIONS = [
 ];
 
 const PATENTS = [
-  { date: "Nov 2025", title: "Method of auto throttle control based on pedal force for electric bicycles", number: "National Patent No. LK/P/1/23828 (pending)", role: "Co-inventor, Wayamba University of Sri Lanka", text: "Detects pedal force in real time and adjusts motor assistance to give proportional support. Developed as Ride Sync." },
-  { date: "Mar 2024", title: "Method for pyrolysis control using interconnected multiple reactors and synthesis gas bleeding", number: "National Patent No. LK/P/1/23048 (pending)", role: "Co-inventor, Wayamba University of Sri Lanka", text: "A controlled pyrolysis method using interconnected reactors to improve the management and use of biomass-derived gases." }
+  { date: "Nov 2025", title: "Method of auto throttle control based on pedal force for electric bicycles", number: "Application No. LK/P/1/23828 · submitted, pending (not yet granted)", role: "Co-inventor, Wayamba University of Sri Lanka", text: "Detects pedal force in real time and adjusts motor assistance to give proportional support. Developed as Ride Sync." },
+  { date: "Mar 2024", title: "Method for pyrolysis control using interconnected multiple reactors and synthesis gas bleeding", number: "Application No. LK/P/1/23048 · submitted, pending (not yet granted)", role: "Co-inventor, Wayamba University of Sri Lanka", text: "A controlled pyrolysis method using interconnected reactors to improve the management and use of biomass-derived gases." }
 ];
 
 // images: list of files inside the images/ folder. Missing files show a "photo coming" box.
