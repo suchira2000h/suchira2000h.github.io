@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suchira Hathurusinghe | Energy storage researcher</title>
-<meta name="description" content="Research portfolio of Suchira Hathurusinghe: battery life extension, flywheel storage, biomass energy and embedded systems.">
+<title>Suchira Hathurusinghe | Engineering researcher</title>
+<meta name="description" content="Research portfolio of Suchira Hathurusinghe: energy systems, thermal engineering, experiments and embedded hardware.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -16,17 +16,14 @@ a{color:var(--teal)}a:focus-visible,button:focus-visible{outline:3px solid var(-
 nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
 nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 24px;white-space:nowrap}
 nav b{font-family:"Bricolage Grotesque";margin-right:auto}nav a{color:var(--mute);text-decoration:none;font-size:15px}nav a:hover{color:var(--ink)}
-.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding:72px 0 56px}
+.hero{padding:72px 0 56px}
 .hero h1{font-size:clamp(2.2rem,5.5vw,3.9rem);font-weight:700;letter-spacing:-.02em}
 .hero p{max-width:62ch;color:var(--mute)}.role{color:var(--teal);font-weight:500;margin:0 0 14px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{padding:11px 20px;border-radius:6px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500}
 .btn.main{background:var(--ink);color:var(--bg)}
-.fly{width:100%;max-width:340px;justify-self:center}
-.fly .spin{transform-origin:150px 150px;animation:spin 40s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.fly .spin{animation:none}html{scroll-behavior:auto}}
-.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center 15%;margin-bottom:18px}
 section{padding:48px 0;border-top:1px solid var(--line)}
 section>.wrap>h2{font-size:1.9rem;margin-bottom:24px}
 .seek{background:var(--card);border-left:5px solid var(--amber);padding:18px 22px;max-width:70ch}
@@ -43,16 +40,15 @@ section>.wrap>h2{font-size:1.9rem;margin-bottom:24px}
 .row .d{color:var(--mute);font-size:15px}.row p{margin:4px 0 0}.row strong{font-weight:500}
 .sk{display:grid;grid-template-columns:170px 1fr;gap:6px 24px}.sk dt{font-weight:500}.sk dd{margin:0;color:var(--mute)}
 footer{padding:40px 0;color:var(--mute);font-size:14px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.fly{max-width:200px;justify-self:start}.row,.sk{grid-template-columns:1fr}}
-</style></head><body>
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}</style></head><body>
 <nav><div class="wrap"><b id="nm"></b><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
 <main>
 <header class="wrap hero"><div>
 <img id="photo" class="photo" alt="Portrait of Suchira Hathurusinghe" hidden>
 <p class="role" id="title"></p><h1 id="headline"></h1><p id="intro"></p>
 <div class="btns" id="btns"></div></div>
-<svg class="fly" viewBox="0 0 300 300" role="img" aria-label="Flywheel illustration"><g class="spin" fill="none" stroke="var(--teal)" stroke-width="3"><circle cx="150" cy="150" r="130"/><circle cx="150" cy="150" r="104" stroke="var(--amber)"/><circle cx="150" cy="150" r="22" fill="var(--amber)" stroke="none"/><path d="M150 46v82M150 172v82M46 150h82M172 150h82M77 77l58 58M165 165l58 58M223 77l-58 58M135 165l-58 58"/></g></svg></header>
-<section id="research"><div class="wrap"><h2>Research focus</h2><p class="seek" id="seek"></p><ul class="chips" id="interests"></ul></div></section>
+</header>
+<section id="research"><div class="wrap"><h2>Research interests</h2><p class="seek" id="seek"></p><ul class="chips" id="interests"></ul></div></section>
 <section id="publications"><div class="wrap"><h2>Publications</h2><div id="pubs"></div></div></section>
 <section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid" id="projs"></div></div></section>
 <section id="background"><div class="wrap"><h2>Background</h2><div id="exp"></div><h3 style="margin:32px 0 12px">Technical skills</h3><dl class="sk" id="skills"></dl><h3 style="margin:32px 0 12px">Leadership</h3><ul id="lead"></ul></div></section>

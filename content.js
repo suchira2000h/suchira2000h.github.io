@@ -3,8 +3,8 @@
 const SITE = {
   name: "Suchira Hathurusinghe",
   title: "Research Assistant, Wayamba University of Sri Lanka",
-  headline: "Making energy storage last longer, and cheaper to build.",
-  intro: "I'm an Engineering Technology graduate (BEngTech Hons, Electrotechnology, CGPA 3.86/4.00) working on lithium-ion battery life extension, flywheel storage, biomass energy and embedded systems. I'm looking for a postgraduate research position (MSc/PhD) with a supervisor working in these areas.",
+  headline: "Engineering across energy, thermal systems and embedded hardware.",
+  intro: "I'm a research assistant at Wayamba University of Sri Lanka and an Engineering Technology graduate (BEngTech Hons, Electrotechnology, CGPA 3.86/4.00). I work across disciplines, from experiments and data analysis to electronics, firmware and prototyping, and I enjoy applying them to practical energy problems.",
   email: "suchira2000h@gmail.com",
   cv: "Suchira_Hathurusinghe_CV.pdf",
   links: [
@@ -12,12 +12,13 @@ const SITE = {
     { label: "LinkedIn", url: "https://www.linkedin.com/in/YOUR-PROFILE" }   // <-- replace
   ],
   photo: "images/profile.jpg",   // optional portrait; leave file out to hide
-  seeking: "I'm seeking a fully funded MSc/PhD position starting 2027 in energy storage, battery systems or sustainable energy. I'm happy to share my thesis, code and data, and to talk about how my work could fit your group.",   // <-- edit
+  seeking: "My latest work estimates the thermal diffusivity of coconut shell with sensor-based experiments and inverse heat conduction analysis. The data is complete and the full-length manuscript is being finalised for an indexed journal. Before this I worked on hybrid battery, capacitor and flywheel storage, battery state-of-charge estimation, biomass pyrolysis and a pedal-assist e-bike system. What connects them is building, measuring and modelling real systems.",   // <-- edit
   interests: [
-    "Hybrid energy storage (Li-ion, capacitors, flywheels)",
-    "Battery state-of-charge estimation and life extension",
-    "Thermal and biomass energy systems",
-    "Embedded systems and electric mobility"
+    "Energy systems and storage",
+    "Thermal and biomass engineering",
+    "Experimental methods and data analysis",
+    "Embedded systems and instrumentation",
+    "Prototyping and applied engineering"
   ]
 };
 
@@ -30,6 +31,11 @@ const PUBLICATIONS = [
 
 // images: list of files inside the images/ folder. Missing files show a "photo coming" box.
 const PROJECTS = [
+  { title: "Thermal diffusivity of coconut shell",
+    meta: "Current research · funded by OGFICE · manuscript in preparation for an indexed journal",
+    text: "Sensor-based radial heat conduction experiments on coconut shell across particle-size fractions, with thermal diffusivity estimated by inverse analysis. Experiments and data collection are complete, and an extended full-length manuscript is close to submission. An abstract is published at WURC 2026.",
+    tags: ["Heat transfer", "Inverse methods", "Biomass", "Data analysis"],
+    images: ["images/thermal-1.jpg", "images/thermal-2.jpg", "images/thermal-3.jpg"] },
   { title: "Life extension of Li-ion batteries with capacitors and a flywheel",
     meta: "Undergraduate thesis, 2025–2026",
     text: "A hybrid storage system that shares power dynamically between a lithium-ion battery, capacitors and a flywheel, so the battery sees fewer damaging current peaks.",
@@ -50,11 +56,6 @@ const PROJECTS = [
     text: "Recovers waste heat and energy-rich gases from biochar production in coconut cottage industries to run a food dehydrator. Supports SDGs 7, 8, 12 and 13.",
     tags: ["Biomass", "Pyrolysis", "Thermal"],
     images: ["images/energizer-1.jpg", "images/energizer-2.jpg"] },
-  { title: "Thermal diffusivity of coconut shell",
-    meta: "Research assistant, funded by OGFICE, 2026–present",
-    text: "Sensor-based experiments and inverse radial conduction analysis to estimate thermal diffusivity across particle-size fractions. A full-length journal manuscript is in preparation.",
-    tags: ["Heat transfer", "Data analysis"],
-    images: ["images/thermal-1.jpg"] },
   { title: "Li-ion state-of-charge estimation models",
     meta: "Accepted journal paper (JESET)",
     text: "Compared polynomial and analytical empirical models for estimating SOC on low-cost, resource-limited hardware.",
