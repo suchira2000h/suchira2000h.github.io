@@ -63,11 +63,12 @@ const PROJECTS = [
     images: ["images/soc-1.jpg"] }
 ];
 
+// logo: optional file in images/logos/ (square PNG works best). Missing files are simply hidden.
 const EXPERIENCE = [
-  { role: "Research Assistant", org: "Wayamba University of Sri Lanka (OGFICE funded)", dates: "Jul 2026 – present", text: "Sensor-based experiments and thermal data analysis; preparing a journal manuscript." },
-  { role: "Trainee Embedded Engineer", org: "Gavesha Labs (Pvt) Ltd.", dates: "Aug 2025 – Feb 2026", text: "Built RC vehicles, wrote ESP32 firmware in MicroPython, designed analog circuits, and mentored students at Gavesh Tech Club." },
-  { role: "BEngTech (Hons) Electrotechnology", org: "Wayamba University of Sri Lanka, IESL-accredited (Sydney Accord)", dates: "Feb 2022 – Jul 2026", text: "CGPA 3.86/4.00. Final two semesters 4.00 SGPA." },
-  { role: "Trainee Assistant Manager", org: "Mathurata Plantations Ltd.", dates: "Apr – Oct 2021", text: "Supervised daily operations of the Halgranoya division." }
+  { role: "Research Assistant", org: "Wayamba University of Sri Lanka (OGFICE funded)", logo: "images/logos/wayamba.png", dates: "Jul 2026 – present", text: "Sensor-based experiments and thermal data analysis; preparing a journal manuscript." },
+  { role: "Trainee Embedded Engineer", org: "Gavesha Labs (Pvt) Ltd.", logo: "images/logos/gavesha.png", dates: "Aug 2025 – Feb 2026", text: "Built RC vehicles, wrote ESP32 firmware in MicroPython, designed analog circuits, and mentored students at Gavesh Tech Club." },
+  { role: "BEngTech (Hons) Electrotechnology", org: "Wayamba University of Sri Lanka, IESL-accredited (Sydney Accord)", logo: "images/logos/wayamba.png", dates: "Feb 2022 – Jul 2026", text: "CGPA 3.86/4.00. Final two semesters 4.00 SGPA." },
+  { role: "Trainee Assistant Manager", org: "Mathurata Plantations Ltd.", logo: "images/logos/mathurata.png", dates: "Apr – Oct 2021", text: "Supervised daily operations of the Halgranoya division." }
 ];
 
 const SKILLS = {

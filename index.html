@@ -37,7 +37,7 @@ section>.wrap>h2{font-size:1.9rem;margin-bottom:24px}
 .proj .body{padding:18px 20px 20px}.proj h3{font-size:1.2rem;margin-bottom:6px}
 .meta{color:var(--mute);font-size:14px;margin:0 0 10px}.proj p{margin:0 0 12px}
 .row{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
-.row .d{color:var(--mute);font-size:15px}.row p{margin:4px 0 0}.row strong{font-weight:500}
+.ex{display:flex;gap:16px;align-items:flex-start}.lg{width:52px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px;flex:none}.row .d{color:var(--mute);font-size:15px}.row p{margin:4px 0 0}.row strong{font-weight:500}
 .sk{display:grid;grid-template-columns:170px 1fr;gap:6px 24px}.sk dt{font-weight:500}.sk dd{margin:0;color:var(--mute)}
 footer{padding:40px 0;color:var(--mute);font-size:14px}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}</style></head><body>
@@ -67,7 +67,7 @@ $("btns").innerHTML=$("btns2").innerHTML=btns;
 $("interests").innerHTML=SITE.interests.map(i=>`<li>${esc(i)}</li>`).join("");
 $("pubs").innerHTML=PUBLICATIONS.map(x=>`<div class="row"><div class="d">${esc(x.year)}<br>${esc(x.kind)}</div><div>${x.url?`<a href="${esc(x.url)}">${esc(x.text)}</a>`:esc(x.text)}<p class="meta">${esc(x.venue)}</p></div></div>`).join("");
 $("projs").innerHTML=PROJECTS.map(x=>`<article class="proj"><div class="shots">${(x.images||[]).map(i=>`<img src="${esc(i)}" alt="${esc(x.title)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>Photo coming: ${esc(i)}</div>'">`).join("")||'<div class="ph">Photo coming</div>'}</div><div class="body"><h3>${esc(x.title)}</h3><p class="meta">${esc(x.meta)}</p><p>${esc(x.text)}</p>${(x.tags||[]).map(t=>`<span class="tag">${esc(t)}</span> `).join("")}</div></article>`).join("");
-$("exp").innerHTML=EXPERIENCE.map(x=>`<div class="row"><div class="d">${esc(x.dates)}</div><div><strong>${esc(x.role)}</strong>, ${esc(x.org)}<p>${esc(x.text)}</p></div></div>`).join("");
+$("exp").innerHTML=EXPERIENCE.map(x=>`<div class="row"><div class="d">${esc(x.dates)}</div><div class="ex">${x.logo?`<img class="lg" src="${esc(x.logo)}" alt="${esc(x.org)} logo" onerror="this.remove()">`:""}<div><strong>${esc(x.role)}</strong>, ${esc(x.org)}<p>${esc(x.text)}</p></div></div></div>`).join("");
 $("skills").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
 $("lead").innerHTML=LEADERSHIP.map(x=>`<li>${esc(x)}</li>`).join("");
 $("refs").innerHTML=REFEREES.map(r=>`<p><strong>${esc(r.name)}</strong><br>${esc(r.role)}<br><a href="mailto:${esc(r.email)}">${esc(r.email)}</a></p>`).join("");
