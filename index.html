@@ -31,9 +31,7 @@ section>.wrap>h2{font-size:1.9rem;margin-bottom:24px}
 .chips li,.tag{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:14px;background:var(--card)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
 .proj{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.shots{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory}
-.shots>*{scroll-snap-align:start;width:100%;aspect-ratio:16/10;object-fit:cover}
-.ph{display:grid;place-items:center;background:repeating-linear-gradient(45deg,var(--bg),var(--bg) 10px,var(--card) 10px,var(--card) 20px);color:var(--mute);font-size:14px;text-align:center;padding:10px}
+.shot{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .proj .body{padding:18px 20px 20px}.proj h3{font-size:1.2rem;margin-bottom:6px}
 .meta{color:var(--mute);font-size:14px;margin:0 0 10px}.proj p{margin:0 0 12px}
 .row{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -68,7 +66,7 @@ $("btns").innerHTML=$("btns2").innerHTML=btns;
 try{$("interests").innerHTML=SITE.interests.map(i=>`<li>${esc(i)}</li>`).join("");}catch(e){console.error(e)}
 try{$("pubs").innerHTML=PUBLICATIONS.map(x=>`<div class="row"><div class="d">${esc(x.year)}<br>${esc(x.kind)}</div><div>${x.url?`<a href="${esc(x.url)}">${esc(x.text)}</a>`:esc(x.text)}<p class="meta">${esc(x.venue)}</p></div></div>`).join("");}catch(e){console.error(e)}
 try{$("pats").innerHTML=PATENTS.map(x=>`<div class="row"><div class="d">${esc(x.date)}</div><div><strong>${esc(x.title)}</strong><p class="meta">${esc(x.number)} · ${esc(x.role)}</p><p>${esc(x.text)}</p></div></div>`).join("");}catch(e){console.error(e)}
-try{$("projs").innerHTML=PROJECTS.map(x=>`<article class="proj"><div class="shots">${(x.images||[]).map(i=>`<img src="${esc(i)}" alt="${esc(x.title)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>Photo coming: ${esc(i)}</div>'">`).join("")||'<div class="ph">Photo coming</div>'}</div><div class="body"><h3>${esc(x.title)}</h3><p class="meta">${esc(x.meta)}</p><p>${esc(x.text)}</p>${(x.tags||[]).map(t=>`<span class="tag">${esc(t)}</span> `).join("")}</div></article>`).join("");}catch(e){console.error(e)}
+try{$("projs").innerHTML=PROJECTS.map(x=>`<article class="proj">${x.image?`<img class="shot" src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy" onerror="this.remove()">`:""}<div class="body"><h3>${esc(x.title)}</h3><p class="meta">${esc(x.meta)}</p><p>${esc(x.text)}</p>${(x.tags||[]).map(t=>`<span class="tag">${esc(t)}</span> `).join("")}</div></article>`).join("");}catch(e){console.error(e)}
 try{$("exp").innerHTML=EXPERIENCE.map(x=>`<div class="row"><div class="d">${esc(x.dates)}</div><div class="ex">${x.logo?`<img class="lg" src="${esc(x.logo)}" alt="${esc(x.org)} logo" onerror="this.remove()">`:""}<div><strong>${esc(x.role)}</strong>, ${esc(x.org)}<p>${esc(x.text)}</p></div></div></div>`).join("");}catch(e){console.error(e)}
 try{$("skills").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");}catch(e){console.error(e)}
 try{$("lead").innerHTML=LEADERSHIP.map(x=>`<li>${esc(x)}</li>`).join("");}catch(e){console.error(e)}
