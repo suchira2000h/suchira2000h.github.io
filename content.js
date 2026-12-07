@@ -29,6 +29,11 @@ const PUBLICATIONS = [
   { year: "2025", text: "Hathurusinghe, H.K.G.S.H., Pathirathna, H.P.M.C.L., Bandara, W.G.R.T., Priyadarshana, G.I.T., Wickramasinghe, I.P.M., Jayathunga, B.J.C.L., & Bandara, M.R.H.E. Development of a Frictionless Flywheel Energy Storage System for Domestic Applications in Sri Lanka.", venue: "ICSD-2025, Colombo, 9–10 May 2025, Book of Abstracts p. 89", kind: "Conference abstract", url: "" }
 ];
 
+const PATENTS = [
+  { date: "Nov 2025", title: "Method of auto throttle control based on pedal force for electric bicycles", number: "National Patent No. LK/P/1/23828 (pending)", role: "Co-inventor, Wayamba University of Sri Lanka", text: "Detects pedal force in real time and adjusts motor assistance to give proportional support. Developed as Ride Sync." },
+  { date: "Mar 2024", title: "Method for pyrolysis control using interconnected multiple reactors and synthesis gas bleeding", number: "National Patent No. LK/P/1/23048 (pending)", role: "Co-inventor, Wayamba University of Sri Lanka", text: "A controlled pyrolysis method using interconnected reactors to improve the management and use of biomass-derived gases." }
+];
+
 // images: list of files inside the images/ folder. Missing files show a "photo coming" box.
 const PROJECTS = [
   { title: "Thermal diffusivity of coconut shell",

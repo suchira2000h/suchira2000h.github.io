@@ -41,7 +41,7 @@ section>.wrap>h2{font-size:1.9rem;margin-bottom:24px}
 .sk{display:grid;grid-template-columns:170px 1fr;gap:6px 24px}.sk dt{font-weight:500}.sk dd{margin:0;color:var(--mute)}
 footer{padding:40px 0;color:var(--mute);font-size:14px}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}</style></head><body>
-<nav><div class="wrap"><b id="nm"></b><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b id="nm"></b><a href="#research">Research</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
 <main>
 <header class="wrap hero"><div>
 <img id="photo" class="photo" alt="Portrait of Suchira Hathurusinghe" hidden>
@@ -50,6 +50,7 @@ footer{padding:40px 0;color:var(--mute);font-size:14px}
 </header>
 <section id="research"><div class="wrap"><h2>Research interests</h2><p class="seek" id="seek"></p><ul class="chips" id="interests"></ul></div></section>
 <section id="publications"><div class="wrap"><h2>Publications</h2><div id="pubs"></div></div></section>
+<section id="patents"><div class="wrap"><h2>Patents</h2><div id="pats"></div></div></section>
 <section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid" id="projs"></div></div></section>
 <section id="background"><div class="wrap"><h2>Background</h2><div id="exp"></div><h3 style="margin:32px 0 12px">Technical skills</h3><dl class="sk" id="skills"></dl><h3 style="margin:32px 0 12px">Leadership</h3><ul id="lead"></ul></div></section>
 <section id="contact"><div class="wrap"><h2>Contact</h2><p>The best way to reach me is by email. My CV is attached below.</p><div class="btns" id="btns2"></div><h3 style="margin:32px 0 8px">Referees</h3><div id="refs"></div></div></section>
@@ -66,6 +67,7 @@ const btns=`<a class="btn main" href="mailto:${esc(SITE.email)}">Email me</a><a 
 $("btns").innerHTML=$("btns2").innerHTML=btns;
 $("interests").innerHTML=SITE.interests.map(i=>`<li>${esc(i)}</li>`).join("");
 $("pubs").innerHTML=PUBLICATIONS.map(x=>`<div class="row"><div class="d">${esc(x.year)}<br>${esc(x.kind)}</div><div>${x.url?`<a href="${esc(x.url)}">${esc(x.text)}</a>`:esc(x.text)}<p class="meta">${esc(x.venue)}</p></div></div>`).join("");
+$("pats").innerHTML=PATENTS.map(x=>`<div class="row"><div class="d">${esc(x.date)}</div><div><strong>${esc(x.title)}</strong><p class="meta">${esc(x.number)} · ${esc(x.role)}</p><p>${esc(x.text)}</p></div></div>`).join("");
 $("projs").innerHTML=PROJECTS.map(x=>`<article class="proj"><div class="shots">${(x.images||[]).map(i=>`<img src="${esc(i)}" alt="${esc(x.title)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>Photo coming: ${esc(i)}</div>'">`).join("")||'<div class="ph">Photo coming</div>'}</div><div class="body"><h3>${esc(x.title)}</h3><p class="meta">${esc(x.meta)}</p><p>${esc(x.text)}</p>${(x.tags||[]).map(t=>`<span class="tag">${esc(t)}</span> `).join("")}</div></article>`).join("");
 $("exp").innerHTML=EXPERIENCE.map(x=>`<div class="row"><div class="d">${esc(x.dates)}</div><div class="ex">${x.logo?`<img class="lg" src="${esc(x.logo)}" alt="${esc(x.org)} logo" onerror="this.remove()">`:""}<div><strong>${esc(x.role)}</strong>, ${esc(x.org)}<p>${esc(x.text)}</p></div></div></div>`).join("");
 $("skills").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
