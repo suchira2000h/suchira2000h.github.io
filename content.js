@@ -1,9 +1,9 @@
-// ============ EDIT ONLY THIS FILE to update your website ============
-// Add/remove items by copying a { ... }, block. Keep commas and quotes.
+
 const SITE = {
   name: "Suchira Hathurusinghe",
   title: "Research Assistant, Wayamba University of Sri Lanka",
-  headline: "Engineering across energy, thermal systems and embedded hardware.",
+  headline: "Suchira Hathurusinghe",
+  lookingFor: "Looking for a research master’s in 2028.",
   intro: "I'm a research assistant at Wayamba University of Sri Lanka and an Engineering Technology graduate (BEngTech Hons, Electrotechnology, CGPA 3.86/4.00). I work across disciplines, from experiments and data analysis to electronics, firmware and prototyping, and I enjoy applying them to practical energy problems.",
   email: "suchira2000h@gmail.com",
   cv: "Suchira_Hathurusinghe_CV.pdf",
